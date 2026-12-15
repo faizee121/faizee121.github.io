@@ -60,7 +60,7 @@
 </div>
 
 <p align="center" style="font-size:0.8rem; color:#64748b; line-height:1.5; margin:0;">
-  📍 Abu Dhabi Emirate, United Arab Emirates &nbsp;|&nbsp; 📞 +971 55 103 9986 &nbsp;|&nbsp; ✉️ <a href="mailto:engineer.faizee@gmail.com" style="color:#60a5fa;">engineer.faizee@gmail.com</a><br>
+  📍 Abu Dhabi Emirate, United Arab Emirates &nbsp;|&nbsp; ✉️ <a href="mailto:engineer.faizee@gmail.com" style="color:#60a5fa;">engineer.faizee@gmail.com</a><br>
   🔗 <a href="https://linkedin.com/in/muhammad-faizan-dev0ps" target="_blank" style="color:#60a5fa;">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/faizee121" target="_blank" style="color:#60a5fa;">GitHub</a> &nbsp;|&nbsp; 🌐 <a href="https://faizee121.github.io/" style="color:#60a5fa;">Portfolio</a>
 </p>
 
