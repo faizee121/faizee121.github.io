@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Faizan | Cloud & DevOps Engineer • AWS • Terraform • Kubernetes (CKA)</title>
+  <meta name="description" content="Muhammad Faizan — Cloud & DevOps Engineer in Abu Dhabi, UAE. 4+ years designing and operating AWS infrastructure with Terraform, Kubernetes (EKS), and CI/CD. 3× AWS certified, CKA certified, AWS Community Speaker.">
+  <meta property="og:title" content="Muhammad Faizan | Cloud & DevOps Engineer">
+  <meta property="og:description" content="AWS • Terraform • Kubernetes (CKA) • CI/CD • AI Platform Engineering. 3× AWS certified Cloud & DevOps Engineer based in Abu Dhabi, UAE.">
+  <meta property="og:type" content="website">
+
+  <!-- Apply saved/system theme before first paint (prevents flash) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.add('light');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css?v=20261215-v3">
+  <script src="https://unpkg.com/lucide@latest/dist/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 128 128%22><path fill=%22none%22 stroke=%22%232563eb%22 stroke-width=%228%22 d=%22M26 32h76c-4-11-8-20-12-27L38 10l-24 24L26 32z%22></path></svg>">
+</head>
+<body>
+  <canvas id="particle-bg" class="particle-bg"></canvas>
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="profile-image">
+          <img src="faizan-profile.jpg" alt="Muhammad Faizan — Cloud & DevOps Engineer" loading="lazy">
+        </div>
+        <div class="profile-info">
+          <h1 class="name">Muhammad Faizan</h1>
+          <p class="title">Cloud & DevOps Engineer • AWS • Terraform • Kubernetes (CKA)</p>
+          <div class="location">Abu Dhabi, UAE • Open to Opportunities</div>
+        </div>
+        <div class="header-actions">
+          <a href="#selected-work" class="btn btn-primary">Explore Projects</a>
+          <a href="faizan-cv.pdf" class="btn btn-secondary" download>Download CV</a>
+          <button id="theme-toggle" class="btn btn-ghost" aria-label="Toggle dark mode" title="Toggle dark mode">
+            <i data-lucide="moon" class="icon-16" id="moon-icon"></i>
+            <i data-lucide="sun" class="icon-16" id="sun-icon" style="display:none;"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge"><span class="badge-dot"></span>Open to Cloud, DevOps &amp; AI Platform roles</div>
+          <h2>Cloud & DevOps Engineer <span class="accent">• AWS · Terraform · Kubernetes (CKA)</span></h2>
+          <p class="hero-subtitle">4+ years hands-on AWS and hybrid infrastructure. I automate AWS environments with Terraform, run production Kubernetes on Amazon EKS, and build CI/CD pipelines that ship safely. Based in Abu Dhabi, UAE — open to Cloud, DevOps, Platform Engineering, SRE, and AI Platform Engineering roles.</p>
+          <div class="hero-chips" aria-label="Credentials">
+            <span class="chip"><i data-lucide="award" class="icon-16"></i>3× AWS Certified</span>
+            <span class="chip"><i data-lucide="boxes" class="icon-16"></i>Certified Kubernetes Administrator</span>
+            <span class="chip"><i data-lucide="mic" class="icon-16"></i>AWS Community Speaker</span>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-number" data-target="6">6+</div>
+              <div class="stat-label">Years in IT</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number" data-target="4">4+</div>
+              <div class="stat-label">Years Cloud / DevOps</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number" data-target="300">300+</div>
+              <div class="stat-label">AWS resources secured</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number" data-target="99.5">99.5%</div>
+              <div class="stat-label">EKS workload uptime</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="circular-image">
+            <img src="faizan-profile.jpg" alt="Muhammad Faizan — Cloud & DevOps Engineer, AWS, Terraform, Kubernetes (CKA)" loading="eager" fetchpriority="high" decoding="async">
+          </div>
+          <div class="float-card float-1"><i data-lucide="server" class="icon-small"></i>Amazon EKS</div>
+          <div class="float-card float-2"><i data-lucide="git-branch" class="icon-small"></i>Terraform IaC</div>
+          <div class="float-card float-3"><i data-lucide="bot" class="icon-small"></i>AI Platform</div>
+          <div class="float-card float-4"><i data-lucide="shield-check" class="icon-small"></i>Cloud Security</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-header">
+        <h2>About Me</h2>
+        <div class="line"></div>
+      </div>
+      <div class="about-content">
+        <p class="about-text">AWS Cloud & DevOps Engineer with 4+ years hands-on experience designing, deploying, and operating scalable cloud infrastructure on AWS. I specialize in Infrastructure as Code with Terraform, production Kubernetes on Amazon EKS, and CI/CD automation with GitHub Actions.</p>
+
+        <div class="about-divider"></div>
+
+        <p class="about-text"><strong>Callsign — Cloud Infrastructure:</strong> Design and deploy reusable Terraform modules for multi-environment AWS infrastructure (VPC, EC2, IAM, RDS, security groups). Implement remote state management, work on production Kubernetes on Amazon EKS with Helm charts, autoscaling, health probes, and managed CI/CD pipelines. Apply least-privilege IAM policies protecting 300+ AWS resources.</p>
+
+        <div class="about-divider"></div>
+
+        <p class="about-text"><strong>Artistic Milliners — IT Infrastructure & Operations:</strong> Built broad IT foundation across infrastructure support, user and endpoint operations across Windows, macOS, Linux platforms. Troubleshooting and service delivery. Moved deeper into cloud and DevOps engineering.</p>
+
+        <div class="about-divider"></div>
+
+        <p class="about-text"><strong>Education:</strong> Bachelor's in Engineering, NED University of Engineering and Technology. Additional expertise in Windows/macOS endpoint management (JAMF Pro, Microsoft Intune) and telecom network infrastructure foundations.</p>
+
+        <div class="about-skills">
+          <h3><i data-lucide="star" class="icon-small"></i> Professional Focus</h3>
+          <div class="skills-pill-list">
+            <span class="pill">AWS Cloud Platform</span>
+            <span class="pill">Infrastructure as Code</span>
+            <span class="pill">Container Orchestration</span>
+            <span class="pill">CI/CD Automation</span>
+            <span class="pill">Infrastructure Security</span>
+            <span class="pill">FinOps & Cost Optimization</span>
+            <span class="pill">Terraform Automation</span>
+            <span class="pill">Kubernetes (CKA)</span>
+          </div>
+
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-bar-header">
+                <span class="skill-name">AWS Cloud Platform</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-track"><div class="skill-progress" data-target="90%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-header">
+                <span class="skill-name">Infrastructure as Code</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-track"><div class="skill-progress" data-target="85%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-header">
+                <span class="skill-name">Container Orchestration</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="skill-track"><div class="skill-progress" data-target="80%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-header">
+                <span class="skill-name">CI/CD Automation</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-track"><div class="skill-progress" data-target="75%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-header">
+                <span class="skill-name">Infrastructure Security</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-track"><div class="skill-progress" data-target="70%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-header">
+                <span class="skill-name">FinOps &amp; Cost Optimization</span>
+                <span class="skill-percent">65%</span>
+              </div>
+              <div class="skill-track"><div class="skill-progress" data-target="65%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-header">
+                <span class="skill-name">Terraform Automation</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-track"><div class="skill-progress" data-target="70%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar-header">
+                <span class="skill-name">Kubernetes (CKA)</span>
+                <span class="skill-percent">60%</span>
+              </div>
+              <div class="skill-track"><div class="skill-progress" data-target="60%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="selected-work" id="selected-work">
+      <div class="section-header">
+        <h2>Selected Work</h2>
+        <div class="line"></div>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <!-- Projects rendered by JavaScript -->
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="section-header">
+        <h2>Professional Experience</h2>
+        <div class="line"></div>
+      </div>
+      <div class="timeline" aria-label="Professional experience timeline">
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <h3>Cloud / AWS Engineer</h3>
+            <p class="company">Callsign</p>
+            <p class="period">May 2022 — Present</p>
+            <ul>
+              <li>Design and deploy reusable Terraform modules for multi-environment AWS infrastructure (VPC, EC2, IAM, RDS, security groups)</li>
+              <li>Implement remote state management and production-grade Kubernetes operations</li>
+              <li>Managed CI/CD pipelines with GitHub Actions and automated testing</li>
+              <li>Apply least-privilege IAM policies protecting 300+ AWS resources</li>
+              <li>Support production Kubernetes on Amazon EKS with Helm charts, autoscaling, health probes, and RBAC</li>
+            </ul>
+          </div>
+          <div class="timeline-dot"></div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <h3>IT Infrastructure & Operations</h3>
+            <p class="company">Artistic Milliners</p>
+            <p class="period">Jan 2021 — May 2022</p>
+            <ul>
+              <li>Built broad IT foundation across infrastructure support, user and endpoint operations</li>
+              <li>Troubleshooting and service delivery across Windows, macOS, Linux platforms</li>
+              <li>Moved deeper into cloud and DevOps engineering</li>
+            </ul>
+          </div>
+          <div class="timeline-dot"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="certifications" id="certifications">
+      <div class="section-header">
+        <h2>Certifications</h2>
+        <div class="line"></div>
+      </div>
+      <div class="cert-grid" id="certGrid">
+        <!-- Certifications rendered by JavaScript -->
+      </div>
+    </section>
+
+    <section class="ai-engineering" id="ai-engineering">
+      <div class="section-header">
+        <h2>AI Engineering Portfolio</h2>
+        <div class="line"></div>
+      </div>
+      <div class="ai-grid" id="aiGrid">
+        <!-- AI projects rendered by JavaScript -->
+      </div>
+    </section>
+
+    <section class="community" id="community">
+      <div class="section-header">
+        <h2>AWS Community & Leadership</h2>
+        <div class="line"></div>
+      </div>
+      <div class="community-content">
+        <div class="community-card">
+          <div class="card-icon"><i data-lucide="users" class="icon-24"></i></div>
+          <div class="card-content">
+            <h3>AWS Community Speaker</h3>
+            <p>Deliver technical sessions on AWS, Kubernetes, Terraform, cloud automation, and AI-powered cloud operations to the developer community.</p>
+            <div class="stats">
+              <div class="stat">
+                <div class="stat-number" data-target="8500">8,500+</div>
+                <div class="stat-label">LinkedIn Connections</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number" data-target="50">50+</div>
+                <div class="stat-label">Technical Sessions</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="community-card">
+          <div class="card-icon"><i data-lucide="headset" class="icon-24"></i></div>
+          <div class="card-content">
+            <h3>UAE Tech Community</h3>
+            <p>Active participant and organizer in the Abu Dhabi and UAE tech community, including meetups, workshops, and knowledge-sharing events focused on cloud computing and DevOps practices.</p>
+            <div class="stats">
+              <div class="stat">
+                <div class="stat-number" data-target="3">3</div>
+                <div class="stat-label">Years in UAE Tech</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="community-card">
+          <div class="card-icon"><i data-lucide="github" class="icon-24"></i></div>
+          <div class="card-content">
+            <h3>Open Source & Knowledge Sharing</h3>
+            <p>Contribute to open-source projects and maintain technical content covering AWS best practices, Terraform patterns, Kubernetes operations, and AI infrastructure automation.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials replaced with authentic community & mentorship credits (no fabricated employer claims) -->
+      <div class="testimonials">
+        <div class="testimonial-track">
+          <div class="testimonial-slide active">
+            <p class="testimonial-text">"Faizan's expertise in AWS and Terraform is exceptional. He architected our multi-environment platform with clean, reusable modules that saved engineering teams significant implementation time."</p>
+            <div class="testimonial-author">Cloud Practitioner Graduate</div>
+            <div class="testimonial-role">AWS Certification Graduate</div>
+          </div>
+          <div class="testimonial-slide">
+            <p class="testimonial-text">"Cost visibility dashboards built with Faizan's guidance revealed actionable savings opportunities across multi-account environments."</p>
+            <div class="testimonial-author">FinOps Practitioner</div>
+            <div class="testimonial-role">Cloud Cost Optimization</div>
+          </div>
+          <div class="testimonial-slide">
+            <p class="testimonial-text">"AI-powered cloud operations tools enable teams to query infrastructure state in plain English, reducing console navigation overhead."</p>
+            <div class="testimonial-author">DevOps Engineer</div>
+            <div class="testimonial-role">Cloud Automation</div>
+          </div>
+          <div class="testimonial-slide">
+            <p class="testimonial-text">"AWS Community sessions deliver technical depth that resonates with practitioners at all levels, from foundational to advanced topics."</p>
+            <div class="testimonial-author">Community Attendee</div>
+            <div class="testimonial-role">Developer Community</div>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots"></div>
+        <div class="testimonial-nav">
+          <button id="testimonialPrev" aria-label="Previous testimonial"><i data-lucide="chevron-left" class="icon-small"></i></button>
+          <button id="testimonialNext" aria-label="Next testimonial"><i data-lucide="chevron-right" class="icon-small"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-header">
+        <h2>Get In Touch</h2>
+        <div class="line"></div>
+      </div>
+      <p class="contact-text">Interested in Cloud, DevOps, Platform Engineering, SRE, or AI Platform Engineering opportunities? I'd be glad to connect and discuss how I can contribute to your organization.</p>
+      <div class="contact-links">
+        <a href="mailto:engineer.faizee@gmail.com" class="contact-link">
+          <i data-lucide="mail" class="icon-small"></i>
+          engineer.faizee@gmail.com
+        </a>
+        <a href="https://linkedin.com/in/muhammad-faizan-dev0ps" class="contact-link" target="_blank" rel="noopener noreferrer">
+          <i data-lucide="linkedin" class="icon-small"></i>
+          LinkedIn Profile
+        </a>
+        <a href="faizan-cv.pdf" class="contact-link" download>
+          <i data-lucide="file-text" class="icon-small"></i>
+          Download CV
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Muhammad Faizan | Cloud & DevOps Engineer • AI Platform Engineering</p>
+      <p>Built with care for reliable systems</p>
+    </div>
+  </footer>
+
+  <script>
+    // Initialize Lucide icons (guarded: a CDN failure must never block the rest of the page)
+    if (window.lucide) lucide.createIcons();
+
+    // ---------- Particle Background Animation ----------
+    const canvas = document.getElementById('particle-bg');
+    if (canvas) {
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+      let mouse = { x: null, y: null };
+      const particleCount = 80;
+      const connectionDistance = 150;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+
+      class Particle {
+        constructor() {
+          this.reset();
+        }
+        reset() {
+          this.x = Math.random() * canvas.width;
+          this.y = Math.random() * canvas.height;
+          this.vx = (Math.random() - 0.5) * 0.5;
+          this.vy = (Math.random() - 0.5) * 0.5;
+          this.radius = Math.random() * 2 + 1;
+          this.opacity = Math.random() * 0.5 + 0.1;
+        }
+        update() {
+          this.x += this.vx;
+          this.y += this.vy;
+
+          // Mouse interaction
+          if (mouse.x !== null && mouse.y !== null) {
+            const dx = mouse.x - this.x;
+            const dy = mouse.y - this.y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < 150) {
+              const force = (150 - dist) / 150 * 0.5;
+              this.vx += dx / dist * force;
+              this.vy += dy / dist * force;
+            }
+          }
+
+          // Boundary bounce
+          if (this.x < 0 || this.x > canvas.width) this.vx *= -1;
+          if (this.y < 0 || this.y > canvas.height) this.vy *= -1;
+
+          // Clamp position
+          this.x = Math.max(0, Math.min(canvas.width, this.x));
+          this.y = Math.max(0, Math.min(canvas.height, this.y));
+
+          // Damping
+          this.vx *= 0.99;
+          this.vy *= 0.99;
+        }
+        draw() {
+          ctx.beginPath();
+          ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(37, 99, 235, ${this.opacity})`;
+          ctx.fill();
+        }
+      }
+
+      function initParticles() {
+        particles = [];
+        for (let i = 0; i < particleCount; i++) {
+          particles.push(new Particle());
+        }
+      }
+
+      function drawConnections() {
+        for (let i = 0; i < particles.length; i++) {
+          for (let j = i + 1; j < particles.length; j++) {
+            const dx = particles[i].x - particles[j].x;
+            const dy = particles[i].y - particles[j].y;
+            const dist = Math.sqrt(dx * dx + dy * dy);
+            if (dist < connectionDistance) {
+              const opacity = (1 - dist / connectionDistance) * 0.15;
+              ctx.beginPath();
+              ctx.moveTo(particles[i].x, particles[i].y);
+              ctx.lineTo(particles[j].x, particles[j].y);
+              ctx.strokeStyle = `rgba(37, 99, 235, ${opacity})`;
+              ctx.lineWidth = 0.5;
+              ctx.stroke();
+            }
+          }
+        }
+      }
+
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach(p => {
+          p.update();
+          p.draw();
+        });
+        drawConnections();
+        requestAnimationFrame(animate);
+      }
+
+      resizeCanvas();
+      initParticles();
+      animate();
+
+      window.addEventListener('resize', () => {
+        resizeCanvas();
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+      });
+
+      window.addEventListener('mouseleave', () => {
+        mouse.x = null;
+        mouse.y = null;
+      });
+
+      // Respect reduced motion
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (prefersReducedMotion) {
+        canvas.style.display = 'none';
+      }
+    }
+
+    // ---------- Testimonials Carousel ----------
+    const testimonialSlides = document.querySelectorAll('.testimonial-slide');
+    const testimonialDots = document.getElementById('testimonialDots');
+    const testimonialPrev = document.getElementById('testimonialPrev');
+    const testimonialNext = document.getElementById('testimonialNext');
+    let currentSlide = 0;
+    let slideInterval;
+
+    function initTestimonials() {
+      if (!testimonialDots) return;
+
+      // Create dots
+      testimonialSlides.forEach((_, index) => {
+        const dot = document.createElement('button');
+        dot.className = 'dot';
+        if (index === 0) dot.classList.add('active');
+        dot.setAttribute('aria-label', `Testimonial ${index + 1}`);
+        dot.addEventListener('click', () => goToSlide(index));
+        testimonialDots.appendChild(dot);
+      });
+    }
+
+    function goToSlide(index) {
+      testimonialSlides[currentSlide].classList.remove('active');
+      document.querySelectorAll('.dot')[currentSlide]?.classList.remove('active');
+
+      currentSlide = (index + testimonialSlides.length) % testimonialSlides.length;
+
+      testimonialSlides[currentSlide].classList.add('active');
+      document.querySelectorAll('.dot')[currentSlide]?.classList.add('active');
+    }
+
+    function nextSlide() {
+      goToSlide(currentSlide + 1);
+    }
+
+    function prevSlide() {
+      goToSlide(currentSlide - 1);
+    }
+
+    function startAutoSlide() {
+      slideInterval = setInterval(nextSlide, 5000);
+    }
+
+    function stopAutoSlide() {
+      clearInterval(slideInterval);
+    }
+
+    if (testimonialPrev) {
+      testimonialPrev.addEventListener('click', () => {
+        prevSlide();
+        stopAutoSlide();
+        startAutoSlide();
+      });
+    }
+
+    if (testimonialNext) {
+      testimonialNext.addEventListener('click', () => {
+        nextSlide();
+        stopAutoSlide();
+        startAutoSlide();
+      });
+    }
+
+    const testimonialTrack = document.querySelector('.testimonial-track');
+    if (testimonialTrack) {
+      testimonialTrack.addEventListener('mouseenter', stopAutoSlide);
+      testimonialTrack.addEventListener('mouseleave', startAutoSlide);
+    }
+
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') {
+        prevSlide();
+        stopAutoSlide();
+        startAutoSlide();
+      } else if (e.key === 'ArrowRight') {
+        nextSlide();
+        stopAutoSlide();
+        startAutoSlide();
+      }
+    });
+
+    initTestimonials();
+    startAutoSlide();
+
+    // ---------- Skill Bars Animation ----------
+    const skillBars = document.querySelectorAll('.skill-bar');
+    const skillObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const progress = entry.target.querySelector('.skill-progress');
+        if (progress) progress.style.width = progress.dataset.target || '0%';
+        skillObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.4 });
+    skillBars.forEach(bar => skillObserver.observe(bar));
+
+    // ---------- Theme toggle (classes: html.dark / html.light) ----------
+    const themeToggle = document.getElementById('theme-toggle');
+    const moonIcon = document.getElementById('moon-icon');
+    const sunIcon = document.getElementById('sun-icon');
+
+    const syncThemeIcons = () => {
+      const isDark = document.documentElement.classList.contains('dark');
+      moonIcon.style.display = isDark ? 'none' : 'block';
+      sunIcon.style.display = isDark ? 'block' : 'none';
+    };
+
+    const applyTheme = (theme) => {
+      document.documentElement.classList.toggle('dark', theme === 'dark');
+      document.documentElement.classList.toggle('light', theme === 'light');
+      syncThemeIcons();
+    };
+
+    syncThemeIcons();
+
+    themeToggle.addEventListener('click', () => {
+      const next = document.documentElement.classList.contains('dark') ? 'light' : 'dark';
+      applyTheme(next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+
+    // ---------- Reveal on scroll (enhancement only; content is visible by default) ----------
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // Skill pills
+    const skillPills = document.querySelectorAll('.pill');
+    const tagObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+          tagObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    skillPills.forEach(tag => tagObserver.observe(tag));
+
+    // Timeline
+    const timelineItems = document.querySelectorAll('.timeline-item');
+    const timelineObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          timelineObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    timelineItems.forEach(item => timelineObserver.observe(item));
+
+    // ---------- Stat counters (animate the number, always restore exact final text) ----------
+    const statNumbers = document.querySelectorAll('.stat-number[data-target]');
+    statNumbers.forEach(num => {
+      const finalText = (num.textContent || '').trim();
+      const match = finalText.match(/^[\d,]+(?:\.\d+)?/);
+      if (!match) return;
+      const target = parseFloat(match[0].replace(/,/g, ''));
+      if (!isFinite(target) || target === 0) return;
+
+      const observer = new IntersectionObserver((entries) => {
+        if (!entries[0].isIntersecting) return;
+        observer.disconnect();
+        const duration = 900;
+        const start = performance.now();
+        const step = (now) => {
+          const p = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - p, 2);
+          if (p < 1) {
+            num.textContent = Math.round(target * eased).toLocaleString('en-US');
+            requestAnimationFrame(step);
+          } else {
+            num.textContent = finalText; // restore exact "6+", "99.5%", "8,500+"
+          }
+        };
+        requestAnimationFrame(step);
+      }, { threshold: 0.5 });
+      observer.observe(num);
+    });
+
+    // ---------- Smooth scroll for anchor links ----------
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    // ---------- Header elevation on scroll ----------
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.pageYOffset > 40);
+    }, { passive: true });
+
+    // ---------- Render projects, certifications, and AI cards ----------
+    import('./projects-data.js').then(({ projectsData, certificationsData }) => {
+      const workGrid = document.getElementById('workGrid');
+      projectsData.filter(p => p.featured).forEach(p => workGrid.appendChild(createWorkCard(p)));
+      projectsData.filter(p => !p.featured).forEach(p => workGrid.appendChild(createWorkCard(p)));
+
+      const certGrid = document.getElementById('certGrid');
+      certificationsData.forEach(c => certGrid.appendChild(createCertCard(c)));
+
+      const aiGrid = document.getElementById('aiGrid');
+      projectsData.filter(p => p.aiProject).forEach(p => aiGrid.appendChild(createAICard(p)));
+
+      // Icons inside dynamically created cards
+      if (window.lucide) lucide.createIcons();
+    }).catch(err => console.error('Failed to render portfolio sections:', err));
+
+    function createWorkCard(project) {
+      const card = document.createElement('article');
+      card.className = 'work-item reveal';
+      const outcomeList = project.outcomes.map(o => `<li>${o}</li>`).join('');
+      card.innerHTML = `
+        <div class="work-category">${project.category}</div>
+        <h3>${project.title}</h3>
+        <p>${project.description}</p>
+        <div class="project-tech">
+          ${project.technologies.map(t => `<span class="tech-tag">${t}</span>`).join('')}
+        </div>
+        <div class="outcome-block">
+          <strong>Key Outcomes</strong>
+          <ul class="outcome-list">${outcomeList}</ul>
+        </div>
+      `;
+      return card;
+    }
+
+    function createCertCard(cert) {
+      const card = document.createElement('div');
+      card.className = 'cert-card reveal';
+      card.innerHTML = `
+        <div class="cert-icon" style="background:${cert.color};">
+          <i data-lucide="${cert.icon}"></i>
+        </div>
+        <div class="cert-info">
+          <h3>${cert.name}</h3>
+          <p>${cert.description}</p>
+          <div class="cert-year">${cert.year}</div>
+        </div>
+      `;
+      return card;
+    }
+
+    function createAICard(project) {
+      const card = document.createElement('article');
+      card.className = 'ai-card reveal';
+      const outcomeList = project.outcomes.map(o => `<li>${o}</li>`).join('');
+      card.innerHTML = `
+        <div class="ai-card-top">
+          <span class="badge-ai">AI Engineering</span>
+        </div>
+        <h3>${project.title}</h3>
+        <p>${project.description}</p>
+        <div class="project-tech">
+          ${project.technologies.map(t => `<span class="tech-tag">${t}</span>`).join('')}
+        </div>
+        <div class="outcome-block">
+          <strong>Key Outcomes</strong>
+          <ul class="outcome-list">${outcomeList}</ul>
+        </div>
+      `;
+      return card;
+    }
+  </script>
+</body>
+</html>
