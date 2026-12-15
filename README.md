@@ -1,12 +1,16 @@
-# Muhammad Faizan — Cloud & DevOps Engineer
+# Faizan Qureshi — Cloud & DevOps Engineer
 
 <p align="center">
-  <img src="https://faizee121.github.io/faizan-profile.jpg" alt="Muhammad Faizan — Cloud & DevOps Engineer" style="width:150px; border-radius:50%; border:3px solid #3b82f6; margin-bottom:16px;">
+  <img src="https://faizee121.github.io/faizan-profile.jpg" alt="Faizan Qureshi — Cloud & DevOps Engineer" style="width:150px; border-radius:50%; border:3px solid #3b82f6; margin-bottom:16px;">
+</p>
+
+<h1 align="center" style="font-size:2rem; margin:24px 0 16px; background:linear-gradient(to right,#60a5fa,#a5b4fc); -webkit-background-clip:text; -webkit-text-fill:transparent; letter-spacing:-0.5px;">
+  Faizan Qureshi
 </h1>
 </p>
 
 <h1 align="center" style="font-size:2rem; margin:24px 0 16px; background:linear-gradient(to right,#60a5fa,#a5b4fc); -webkit-background-clip:text; -webkit-text-fill:transparent; letter-spacing:-0.5px;">
-  Muhammad Faizan
+  Faizan Qureshi
 </h1>
 
 <p align="center" style="font-size:1rem; color:#94a3b8; margin-bottom:24px; font-weight:500;">
@@ -60,12 +64,12 @@
 </div>
 
 <p align="center" style="font-size:0.8rem; color:#64748b; line-height:1.5; margin:0;">
-  📍 Abu Dhabi Emirate, United Arab Emirates &nbsp;|&nbsp; ✉️ <a href="mailto:engineer.faizee@gmail.com" style="color:#60a5fa;">engineer.faizee@gmail.com</a><br>
+  📍 Abu Dhabi Emirate, United Arab Emirates &nbsp;|&nbsp; ✉️ 📞 +971 527 929 516 &nbsp;|&nbsp; <a href="mailto:engineer.faizee@gmail.com" style="color:#60a5fa;">engineer.faizee@gmail.com</a><br>
   🔗 <a href="https://linkedin.com/in/muhammad-faizan-dev0ps" target="_blank" style="color:#60a5fa;">LinkedIn</a> &nbsp;|&nbsp; <a href="https://github.com/faizee121" target="_blank" style="color:#60a5fa;">GitHub</a> &nbsp;|&nbsp; 🌐 <a href="https://faizee121.github.io/" style="color:#60a5fa;">Portfolio</a>
 </p>
 
 ---
 
 > **Live site:** https://faizee121.github.io/  
-Professional portfolio of **Muhammad Faizan**, Cloud & DevOps Engineer (AWS · Terraform · Kubernetes/CKA) based in Abu Dhabi, UAE — transitioning toward AI Platform Engineering.
+Professional portfolio of **Faizan Qureshi**, Cloud & DevOps Engineer (AWS · Terraform · Kubernetes/CKA) based in Abu Dhabi, UAE — transitioning toward AI Platform Engineering.
 

@@ -1,5 +1,5 @@
 /*
-  Muhammad Faizan - Cloud & DevOps Portfolio Projects
+  Faizan Qureshi - Cloud & DevOps Portfolio Projects
   Enhanced data file with detailed project information
 */
 
